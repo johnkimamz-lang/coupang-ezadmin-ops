@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coupang Wing DOM Crawler"
+  short_description: "쿠팡윙 입고관리 화면 DOM 수집 자동화"
+  default_prompt: "Use $coupang-wing-dom-crawler to collect Coupang Wing Rocket Growth inbound rows from visible DOM only."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ezadmin Period Stock"
+  short_description: "Download and parse Ezadmin period stock"
+  default_prompt: "Use $ezadmin-period-stock to download yesterday period stock from Ezadmin and parse it."

@@ -1,0 +1,26 @@
+{
+  "name": "coupang-ezadmin-ops",
+  "version": "0.1.0",
+  "description": "Codex plugin for Coupang Wing DOM collection and Ezadmin period-stock downloads.",
+  "author": {
+    "name": "johnkimamz-lang",
+    "url": "https://github.com/johnkimamz-lang"
+  },
+  "homepage": "https://github.com/johnkimamz-lang/coupang-ezadmin-ops",
+  "repository": "https://github.com/johnkimamz-lang/coupang-ezadmin-ops",
+  "keywords": ["coupang", "ezadmin", "inventory", "dom-crawler", "codex-skill"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Coupang Ezadmin Ops",
+    "shortDescription": "쿠팡윙 DOM 수집과 이지어드민 재고 다운로드 자동화",
+    "longDescription": "A Codex plugin with two skills: Coupang Wing rendered-DOM inbound collection and Ezadmin period-stock download parsing. Both workflows keep credentials out of files and use browser-visible data paths.",
+    "developerName": "johnkimamz-lang",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "쿠팡윙 입고관리 DOM 수집을 실행해줘.",
+      "이지어드민 전날 재고 파일을 받아줘.",
+      "쿠팡 입고 데이터와 이지어드민 재고를 비교해줘."
+    ]
+  }
+}
